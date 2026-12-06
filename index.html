@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fee Collection & Receipt Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loginView" class="login-wrap">
+    <form id="loginForm" class="login-card">
+      <div class="brand-mark">₹</div><p class="eyebrow">CAMPUS FINANCE PORTAL</p>
+      <h1>Welcome back</h1><p class="muted">Sign in to manage student fees and receipts.</p>
+      <label>Username<input name="username" required placeholder="Enter username" autocomplete="username"></label>
+      <label>Password<input name="password" type="password" required placeholder="Enter password" autocomplete="current-password"></label>
+      <button class="primary full">Sign in</button><p id="loginError" class="error"></p>
+      <div class="demo"><b>Demo access</b><br>Admin: admin / Admin@123<br>Cashier: cashier / Cashier@123</div>
+    </form>
+  </div>
+  <div id="appView" class="app hidden">
+    <aside class="sidebar">
+      <div class="side-brand"><span class="brand-mark small">₹</span><div><b>FeeDesk</b><small>Management Portal</small></div></div>
+      <nav>
+        <button class="nav active" data-page="dashboard">▦ <span>Dashboard</span></button>
+        <button class="nav" data-page="students">♙ <span>Students</span></button>
+        <button class="nav" data-page="fees">▤ <span>Fee Structure</span></button>
+        <button class="nav" data-page="assign">＋ <span>Assign Fees</span></button>
+        <button class="nav" data-page="collect">₹ <span>Collect Fee</span></button>
+        <button class="nav" data-page="history">◷ <span>Payment History</span></button>
+        <button class="nav" data-page="reports">▥ <span>Reports</span></button>
+      </nav>
+      <div class="side-bottom"><small>Logged in as</small><b id="sideUser">Admin</b><button id="logoutBtn" class="logout">↪ Sign out</button></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><p class="eyebrow" id="dateLabel">FEE MANAGEMENT</p><h1 id="pageTitle">Dashboard</h1></div><div class="user-chip"><span class="avatar">U</span><span id="topUser">User</span></div></header>
+      <div id="content" class="content"></div>
+    </main>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body></html>
